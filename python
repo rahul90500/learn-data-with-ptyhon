@@ -1,0 +1,202 @@
+'''for i in range(3,10):
+    print(i)'''
+''''for i in range (50,20,-2):
+    print(i)'''
+'''for i in range (10, 0,-1):
+    print(i)'''
+
+'''for column in range (0,5):
+    for row in range (0,5):
+        print ("*" " " , end="") 
+    print()'''
+'''students= ["John", "Jane", "Jim", "Jill"]
+for i,student in enumerate(students):
+    print(f"{i}: {student}")'''
+
+
+'''count =3
+while count >= 0:
+    print(count)
+    count -= 1'''
+
+"""#data structures
+#indexes
+transactions=[100, 200, 300, 400, 500]
+print(transactions[-2])
+print(transactions[1])
+print(transactions[0:3])
+
+transactions[1]=256
+print(transactions)
+
+transactions.append(800)
+print(transactions)
+
+transactions.insert (3,458)
+print(transactions)
+transactions.insert (7, 956)
+print(transactions)
+transactions.insert (18, 856)
+print(transactions)"""
+
+'''# removing specific elements from a list
+transactions=[100, 200, 300, 400, 500]
+transactions.remove ( 300)
+print(transactions)
+
+if 400 in transactions:
+    print("400 is present in the list")
+
+transactions.pop(1)
+print(transactions)'''
+
+'''#finding items in a list
+fruits = ["apple", "banana", "cherry", "date"]
+print (fruits.index("apple"))
+
+#finding the length of a list
+print(len(fruits))'''
+
+'''#tuples, are unmutable, meaning they cannot be changed after creation
+weekdays= ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday")
+print(weekdays)
+print(type(weekdays ))
+
+
+#single element tuple
+t=(1)
+print(type(t),"this is not a tuple")
+t=(1,)
+print(type(t))
+
+#Accessing elements in a tuple
+print(weekdays[2])'''
+
+'''#Tuple pacling and unpacking
+student= ("John", 20, "Male")
+name, age, gender= student
+
+print (name)
+print (age)
+print(gender)
+
+
+#operation on tuples
+numbers= (1, 2, 3, 4, 5)
+print (sum(numbers))
+print (max(numbers))
+print (min(numbers))    
+print (len(numbers))
+
+print (3 in numbers)
+
+ # set, is a collection of unique elements, cant index or 
+colors= {"pagal", "silly", "crazy", "mad"}
+print(colors)
+print(type(colors))
+
+numb= {16,25,39,48,58,16,48,587}
+print(numb)
+colors.add("funny")
+print(colors)
+
+remove_color= "mad"
+print (colors.remove("silly"))'''
+
+'''# removing random elements from a set
+numbers= {1, 2, 3, 4, 5,50, 6,58,89,45,}
+print(numbers.pop())
+
+#Set operations union  intersectio, difference, symmetric difference
+set1= {1, 2, 3, 4, 5}
+set2= {4, 5, 6, 7, 8}
+print(set1| set2)
+print(set1  &set2)
+print(set1 - set2)
+union_set= set1.union(set2)
+
+#Dictionaries, are collections of key-value pairs, where each key is unique and maps to a specific value
+
+
+student = {
+    "name": "Rahul Singh", "age" :"26", "gender": "Male",
+    "course": "Coputer Science"
+}
+print (student)
+print(type(student))
+
+# types of keys possible in dict, int , float, str. bool, tuple , frozenset , none 
+
+data= {"name ": "vishwa ", 101: "student id ", 3.14 : "pi", (10,20,30) : " point", None: "unknown" }
+print (data)
+
+print(data["name "])
+student= {"name ": "vishwa ", 101: "student num ", "studentid" : 55 , 3.14 : "pi", (10,20,30) : " point", None: "unknown" }
+print (student)
+print(student.pop(101))
+
+if "studentid" in student:
+    print ("student id is availale ")
+else:
+    print ("sudent id is not available ")
+
+
+# List inside list 
+matrix= [ 
+    [1,2,3],
+    [4,5,6],
+    [7,8,9]
+]
+print(matrix[2])
+
+# dict inside dict 
+students = {
+    101: {"name ": "Rahul", "age" : 121},
+    102: {"name" : "priya", "age": 132}
+}
+print(students)
+
+
+# list inside dict 
+
+student = {
+    "name": "pagal",
+    "marks": [58,90,460,87]
+}
+print (student["marks"][2])
+
+
+# dict inside list 
+
+studentss = [
+    {"name" : "rinky", "age" : 99},
+    {"name": "pinky" , "age": 18 }
+]
+print (studentss)'''
+
+
+# Slicing 
+
+numbers = [10,20,30,40,50,60,]
+print(numbers[1:5])
+print (numbers [:])
+print (numbers[-5:-2])
+
+# list dict comp
+marks= [85,72,91,68,79]
+# new marks = [90,77,96,73,84]
+new_marks= [mark +5 for mark in marks]
+print(new_marks)
+# with condition 
+high_marks = [mark for mark in marks if mark >= 75]
+print(high_marks)
+#using if else  in a list 
+results= ["pass" if mark >=75 else "Fail" for mark in marks]
+print (results)
+
+#Dictionary  comprehension 
+student = ["rahul", "priya", "amait"]
+name_length= {
+    name: len(name) for name in student
+}
+print(name_length)
